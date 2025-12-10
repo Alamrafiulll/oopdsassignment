@@ -1,0 +1,10 @@
+A001:123:admin
+L001:123:lecturer
+L002:123:lecturer
+L003:123:lecturer
+L004:123:lecturer
+S001:123:student
+S002:123:student
+S003:123:student
+S004:123:student
+S005:123:student
